@@ -39,3 +39,12 @@ input[type=password],input[type=number],select{user-select:text;-webkit-user-sel
 #ui.menu::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(2px 2px at 80% 20%,#67e8f9,transparent),radial-gradient(3px 3px at 65% 60%,#ff8ac4,transparent),radial-gradient(2px 2px at 12% 72%,#ffe14d,transparent);animation:brilha 2.5s ease-in-out infinite alternate}
 @keyframes brilha{from{opacity:.2;transform:translateY(8px)}}
 #game canvas{filter:saturate(1.4) contrast(1.06)}
+/* ranking em tela cheia */
+#ui.rank{background:#0c0a1f;display:flex;flex-flow:row wrap;justify-content:center;align-content:flex-start;gap:8px}
+#ui.rank>*{margin:0}#ui.rank h2{width:100%;text-align:center;padding:8px 48px}#ui.rank>p{width:100%;margin:0 auto}
+#ui.rank ul{list-style:none;padding:0;width:min(100%,480px);order:2}
+#ui.rank li{display:flex;justify-content:space-between;padding:10px 14px;border-bottom:1px solid #ffffff22}
+#ui.rank li.p1{color:#ffd21f;font-size:1.4rem}#ui.rank li.p2{color:#d8e0ee;font-size:1.2rem}#ui.rank li.p3{color:#ff9d5c;font-size:1.1rem}
+#ui.rank>p{order:2}
+#ui.rank button{width:auto;font-size:.85rem;order:1}
+#ui.rank button.sair{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;width:46px;height:46px;padding:0;font-size:1.3rem;z-index:5}

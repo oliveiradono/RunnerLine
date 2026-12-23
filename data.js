@@ -30,7 +30,7 @@ const CONQ=[
 ['Primeiros passos','Corra 500 m',s=>s.max>=500],['Maratonista','Corra 2000 m',s=>s.max>=2000],
 ['Cofre cheio','Junte 200 moedas no total',s=>s.total>=200],['Sem trocados','500 m no modo NO COIN',s=>s.nc>=500],
 ['Turista','Jogue nos 8 mapas',s=>s.mapas.length>=8]];
-const PADRAO={coins:0,total:0,max:0,nc:0,runs:0,dist:0,mapas:[],owned:[0],char:0,map:0,rec:[],recNC:[],conq:[],musica:.5,sfx:.8,tutorial:false};
+const PADRAO={coins:0,total:0,max:0,nc:0,runs:0,dist:0,mapas:[],owned:[0],char:0,map:0,rec:[],recNC:[],tempos:[],conq:[],musica:.5,sfx:.8,tutorial:false};
 let S={...PADRAO};
 try{S={...PADRAO,...JSON.parse(localStorage.getItem('runner')||'{}')}}catch(e){}
 function salvar(){try{localStorage.setItem('runner',JSON.stringify(S))}catch(e){}}
