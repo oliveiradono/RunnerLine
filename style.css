@@ -48,3 +48,13 @@ input[type=password],input[type=number],select{user-select:text;-webkit-user-sel
 #ui.rank>p{order:2}
 #ui.rank button{width:auto;font-size:.85rem;order:1}
 #ui.rank button.sair{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;width:46px;height:46px;padding:0;font-size:1.3rem;z-index:5}
+#cont{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font:italic 900 9rem system-ui;color:#ffd21f;text-shadow:0 6px 0 #ff3d81;pointer-events:none}
+input[type=text]{user-select:text;-webkit-user-select:text;touch-action:auto;font-size:1rem;padding:12px;border-radius:10px;border:1px solid #67e8f9;background:#1d1a45;color:#fff;width:min(100%,320px)}
+#ev{position:fixed;inset:0;pointer-events:none;overflow:hidden;box-shadow:inset 0 0 40px var(--c)}
+#ev b{position:absolute;top:calc(76px + env(safe-area-inset-top));left:50%;translate:-50%;white-space:nowrap;background:#0c0a1fcc;border:2px solid var(--c);border-radius:999px;padding:6px 14px;font-size:.85rem;animation:pulsa 1s infinite alternate}
+#ev i{position:absolute;top:-30px;font-style:normal;opacity:.75;animation:cai 4s linear infinite}
+@keyframes pulsa{to{scale:1.08}}@keyframes cai{to{transform:translateY(105vh) rotate(360deg)}}
+#teclas{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;translate:-50%;display:grid;grid-template-columns:repeat(3,64px);gap:8px;z-index:3}
+#teclas button{height:56px;padding:0;background:#0c0a1f99;border-color:#ffffff66;font-size:1.3rem;touch-action:none}
+#teclas button:first-child{grid-column:2}
+#teclas button:nth-child(2){grid-column:1}
